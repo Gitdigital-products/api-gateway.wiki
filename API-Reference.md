@@ -7,31 +7,33 @@ This section documents core endpoints.
 
 Returns service readiness & dependency status.
 
-POST /tx/send
+POST` /tx/send`
 
 Submits a transaction request to the queue.
 
 Body:
 
-{
-  "to": "0x...",
-  "from": "0x...",
-  "value": "...",
-  "data": "0x...",
-  "gasLimit": 21000
-}
+```
+{`
+  `"to": "0x...",`
+  `"from": "0x...",`
+  `"value": "...",`
+  `"data": "0x...",`
+  `"gasLimit": 21000`
+`}
+```
 
 Returns: Transaction ID + metadata.
 
-GET /tx/:id
+GET `/tx/:id`
 
 Fetches transaction status.
 
-GET /account/:address
+GET `/account/:address`
 
 Returns balance, nonce, and account metadata.
 
-GET /block/latest
+GET `/block/latest`
 
 Returns the latest finalized block header.
 
