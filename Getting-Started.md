@@ -18,16 +18,16 @@ Helm + Helmfile installed
 
 #### Clone the repository:
 
-git clone https://github.com/Gitdigital-products/api-gateway
-cd api-gateway
+`git clone https://github.com/Gitdigital-products/api-gateway`
+`cd api-gateway`
 
 #### Deploy to staging:
 
-helmfile apply -e staging
+`helmfile apply -e staging`
 
 Verify the health endpoint:
 
-GET /health
+`GET /health`
 
 ## First Signed Transaction
 
